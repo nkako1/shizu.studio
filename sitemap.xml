@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://shizu.studio/</loc>
+    <image:image><image:loc>https://shizu.studio/img/bowline-detail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/bowline-hanging.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/hero.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/husk-detail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/husk-twist.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/husk.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/mabe-detail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/mabe.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/peel-detail.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/peel.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/point.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/process-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/scallop-wick.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/scallop.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/sycee-dinner.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/sycee-room.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/sycee-side.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/tent.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/wick-tips.jpg</image:loc></image:image>
+    <image:image><image:loc>https://shizu.studio/img/wick.jpg</image:loc></image:image>
+  </url>
+</urlset>
